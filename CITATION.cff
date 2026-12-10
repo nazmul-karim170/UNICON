@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "UNICON: Combating Label Noise Through Uniform Selection and Contrastive Learning"
+type: software
+repository-code: "https://github.com/nazmul-karim170/UNICON"
+license: MIT
+authors:
+  - family-names: Karim
+    given-names: Nazmul
+  - family-names: Rizve
+    given-names: Mamshad Nayeem
+  - family-names: Rahnavard
+    given-names: Nazanin
+  - family-names: Mian
+    given-names: Ajmal
+  - family-names: Shah
+    given-names: Mubarak
+identifiers:
+  - type: other
+    value: "arXiv:2203.14542"
+    description: arXiv preprint
+preferred-citation:
+  type: conference-paper
+  title: "UniCon: Combating Label Noise Through Uniform Selection and Contrastive Learning"
+  authors:
+    - family-names: Karim
+      given-names: Nazmul
+    - family-names: Rizve
+      given-names: Mamshad Nayeem
+    - family-names: Rahnavard
+      given-names: Nazanin
+    - family-names: Mian
+      given-names: Ajmal
+    - family-names: Shah
+      given-names: Mubarak
+  collection-title: "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+  year: 2022
+  start: 9676
+  end: 9686
+  url: "https://openaccess.thecvf.com/content/CVPR2022/html/Karim_UniCon_Combating_Label_Noise_Through_Uniform_Selection_and_Contrastive_Learning_CVPR_2022_paper.html"
